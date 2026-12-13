@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ammar Ahmad | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080b14;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #0d1220;
+    border-bottom: 1px solid #20283b;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 700;
+    color: #a78bfa;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 8vw, 65px);
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.hero p {
+    color: #a6adbb;
+    font-size: 16px;
+    max-width: 500px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: #8b5cf6;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #6d42d9;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 70px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.section-title span {
+    color: #a78bfa;
+}
+
+.about-box {
+    max-width: 750px;
+    margin: auto;
+    background: #111827;
+    border: 1px solid #263047;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+    color: #b8c0cf;
+}
+
+.contact-container {
+    max-width: 650px;
+    margin: auto;
+    display: grid;
+    gap: 18px;
+}
+
+.contact-card {
+    background: #111827;
+    border: 1px solid #263047;
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    border-color: #a78bfa;
+    transform: translateY(-3px);
+}
+
+.contact-icon {
+    font-size: 27px;
+}
+
+.contact-card h3 {
+    font-size: 16px;
+}
+
+.contact-card p {
+    color: #a6adbb;
+    font-size: 13px;
+}
+
+.contact-card a {
+    color: #a78bfa;
+    text-decoration: none;
+    word-break: break-word;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #0d1220;
+    color: #858da0;
+    font-size: 13px;
+    border-top: 1px solid #20283b;
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    nav a {
+        margin-left: 9px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">AMMAR.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<div class="hero" id="home">
+    <h1>Hello, I'm <span>Ammar Ahmad</span></h1>
+    <p>
+        Welcome to my personal portfolio.
+        A place to showcase my digital journey,
+        creativity and interests.
+    </p>
+    <a href="#contact" class="btn">Contact Me</a>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-title">About <span>Me</span></h2>
+
+    <div class="about-box">
+        <p>
+            Hi! I'm Ammar Ahmad.
+            Welcome to my personal website.
+            I'm passionate about creativity,
+            technology and learning new things.
+            This website is my little corner
+            of the internet.
+        </p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2 class="section-title">Get In <span>Touch</span></h2>
+
+    <div class="contact-container">
+
+        <div class="contact-card">
+            <div class="contact-icon">📞</div>
+            <div>
+                <h3>Mobile Number</h3>
+                <p>
+                    <a href="tel:9555270215">
+                        9555270215
+                    </a>
+                </p>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">📸</div>
+            <div>
+                <h3>Instagram</h3>
+                <p>
+                    <a href="https://www.instagram.com/ammar_ahmad_09/" target="_blank">
+                        @ammar_ahmad_09
+                    </a>
+                </p>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">▶️</div>
+            <div>
+                <h3>YouTube</h3>
+                <p>
+                    <a href="https://youtube.com/@bestoryfull?si=1rz79vWqZOp9Heon" target="_blank">
+                        Be Storyfull
+                    </a>
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Ammar Ahmad. All Rights Reserved.</p>
+    <p>Designed with creativity ❤️</p>
+</footer>
+
+</body>
+</html>
